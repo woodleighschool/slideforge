@@ -14,6 +14,7 @@ lockfile = true
 
 [monorepo]
 config_roots = ["apps/web", "packages/core"]
+lockfile = false
 
 [tasks.deps]
 run = "pnpm install --frozen-lockfile"
