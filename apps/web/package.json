@@ -16,7 +16,7 @@
     "types": "wrangler types --include-runtime false"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@fontsource-variable/geist": "^5.3.1",
     "@slideforge/core": "workspace:*",
     "class-variance-authority": "^0.7.1",
