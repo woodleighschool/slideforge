@@ -1,0 +1,4 @@
+{
+  "oxc.configPath": "apps/web/.oxlintrc.json",
+  "oxc.path.tsgolint": "./apps/web/node_modules/.bin/tsgolint"
+}

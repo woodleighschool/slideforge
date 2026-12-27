@@ -9,4 +9,5 @@ dist/
 !.env.example
 .vscode/*
 !.vscode/extensions.json
+!.vscode/settings.json
 /apps/web/worker-configuration.d.ts
